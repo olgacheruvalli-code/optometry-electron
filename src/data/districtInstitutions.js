@@ -37,7 +37,8 @@ const baseInstitutions = {
     "CHC Katampazhipuram", "CHC Chalissery", "District Hospital Palakkad"
   ],
   Malappuram: [
-    "CHC Chungathara", "CHC Edapal", "CHC Kalikavu", "CHC URANGATTIRI", "District Hospital Nilambur", "THQH Tirurangadi"
+    "CHC Chungathara", "CHC Edapal", "CHC Kalikavu", "CHC URANGATTIRI", "District Hospital Nilambur", "THQH Tirurangadi",
+    "Government General Hospital, Manjeri", "Government Medical College, Manjeri"
   ],
   Kozhikode: [
   "CHC Mukkam", "CHC orkkattery", "CHC Narikkuni", "District Hospital Vadakara",
