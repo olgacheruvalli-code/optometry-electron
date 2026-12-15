@@ -260,6 +260,7 @@ const OldAgedSpectaclesSchema = new mongoose.Schema(
     institution: String,
     optometrist: String,
     optometristName: String,
+    optometristPhone: String,
     deliveryStatus: { type: String, default: "Pending" },
     supplierExportStatus: { type: String, default: "Pending" },
     supplierExportDate: { type: String, default: "" },
